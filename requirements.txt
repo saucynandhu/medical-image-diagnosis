@@ -1,0 +1,10 @@
+torch
+torchvision
+opencv-python
+Pillow
+scikit-learn
+matplotlib
+seaborn
+pandas
+tqdm
+imbalanced-learn
